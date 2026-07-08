@@ -1,0 +1,14 @@
+{
+    "name": "root/panel",
+    "autoload": {
+        "psr-4": {
+            "Root\\Panel\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "celvin"
+        }
+    ],
+    "require": {}
+}
